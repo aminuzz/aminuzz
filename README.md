@@ -29,7 +29,6 @@ Hi, I'm Aminuz, a Computer Science student at the New York Institute of Technolo
 
 ## 📈 GitHub Stats
 
-![Aminuz's GitHub stats](https://github-readme-stats.vercel.app/api?username=aminuzz&show_icons=true&include_all_commits=true&hide_rank=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=20&theme=radical)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=aminuzz&theme=radical)
 
