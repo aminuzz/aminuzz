@@ -4,7 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,30&height=200&section=header&text=Aminuz%20Zaman&fontSize=70&fontColor=ffffff&animation=fadeIn" alt="header" />
 
 <a href="https://github.com/aminuzz">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Aspiring+Cybersecurity+Professional;CS+%40+NYIT+%7C+Network+Security;CTF+Player+%E2%80%94+TryHackMe+%40laminate;Learning+Binary+Exploitation+%26+Reverse+Engineering;CompTIA+Security%2B+in+progress" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=900&height=50&lines=Aspiring+Cybersecurity+Professional;CS+%40+NYIT+%7C+Network+Security;CTF+Player+%E2%80%94+TryHackMe+%40laminate;Learning+Binary+Exploitation+%26+Reverse+Engineering;CompTIA+Security%2B+in+progress" alt="Typing SVG" />
 </a>
 
 </div>
