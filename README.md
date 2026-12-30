@@ -28,8 +28,6 @@ Hi, I'm Aminuz, a Computer Science student at the New York Institute of Technolo
 - Cisco CCNA (planned)
 
 ## 📈 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=20&theme=radical)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=aminuzz&theme=radical&v=3)
 
 ## 🎯 TryHackMe
