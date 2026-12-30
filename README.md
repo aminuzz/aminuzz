@@ -66,12 +66,9 @@ class Aminuz:
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aminuzz&show_icons=true&count_private=true&hide_border=true&theme=radical" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=8&hide_border=true&theme=radical" alt="top langs" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=8&hide_border=true&theme=radical" alt="top langs" />
 
 <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=aminuzz&bg_color=0d1117&color=f85d7e&line=f85d7e&point=ffffff&area=true&hide_border=true" alt="activity graph" />
-
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=aminuzz&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=4" alt="trophies" />
 
 </div>
 
