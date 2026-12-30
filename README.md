@@ -27,9 +27,6 @@ Hi, I'm Aminuz, a Computer Science student at the New York Institute of Technolo
 - CompTIA Security+ (in progress)
 - Cisco CCNA (planned)
 
-## 📈 GitHub Stats
-![GitHub Streak](https://streak-stats.demolab.com/?user=aminuzz&theme=radical&v=3)
-
 ## 🎯 TryHackMe
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-laminate-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/laminate)
