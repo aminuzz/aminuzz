@@ -66,6 +66,7 @@ class Aminuz:
 
 <div align="center">
 
+<img height="165" src="https://streak-stats.demolab.com/?user=aminuzz&theme=radical&hide_border=true" alt="streak" />
 <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=8&hide_border=true&theme=radical" alt="top langs" />
 
 <img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=aminuzz&bg_color=0d1117&color=f85d7e&line=f85d7e&point=ffffff&area=true&hide_border=true" alt="activity graph" />
