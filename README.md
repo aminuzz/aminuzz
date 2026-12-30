@@ -1,37 +1,116 @@
-## Hi there 👋
+<!-- ===== HEADER ===== -->
+<div align="center">
 
-Hi, I'm Aminuz, a Computer Science student at the New York Institute of Technology concentrating in Network Security. I focus on hands-on offensive and defensive security. I document TryHackMe rooms by topic, and I've built projects spanning Active Directory and help-desk simulation, host-based file integrity monitoring with Linux auditd, and phishing PCAP forensics. I'm currently preparing for the CompTIA Security+ certification (Cisco CCNA next) and working through blue-team fundamentals. Always building and learning, let's connect.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,30&height=200&section=header&text=Aminuz%20Zaman&fontSize=60&fontColor=ffffff&animation=fadeIn&desc=Breaking%20into%20Cybersecurity%20%7C%20Red%20Team%20%E2%86%92%20Blue%20Team&descAlignY=62&descSize=18" alt="header" />
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Aspiring+Cybersecurity+Professional;CS+%40+NYIT+%7C+Network+Security;CTF+Player+%E2%80%94+TryHackMe+%40laminate;Learning+Binary+Exploitation+%26+Reverse+Engineering;CompTIA+Security%2B+in+progress" alt="Typing SVG" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=aminuzz&label=Profile%20Views&color=F75C7E&style=flat" alt="profile views" />
+
+</div>
+
+<!-- ===== ABOUT ===== -->
+## 🧑‍💻 About Me
+
+```python
+class Aminuz:
+    def __init__(self):
+        self.school    = "New York Institute of Technology"
+        self.focus     = "Network Security (offensive + defensive)"
+        self.now       = ["TryHackMe rooms", "Binary exploitation", "Blue-team fundamentals"]
+        self.certs     = ["CompTIA Security+ (in progress)", "Cisco CCNA (next)"]
+        self.motto     = "Solve it, understand WHY, then write it up."
+```
+
+- 🔭 I document every TryHackMe room I solve, by topic, in my [**tryhackme-walkthroughs**](https://github.com/aminuzz/tryhackme-walkthroughs) repo.
+- 🛡️ Projects spanning **Active Directory & help-desk simulation**, **host-based file-integrity monitoring with Linux `auditd`**, and **phishing PCAP forensics**.
+- 🌱 Currently leveling up on **binary exploitation / reverse engineering** and the **SOC / blue-team** path.
+- 💬 Ask me about CTFs, privilege escalation, or anything Linux.
+
+<!-- ===== TECH & TOOLS ===== -->
 ## 🛠️ Technologies & Tools
 
-![Linux](https://img.shields.io/badge/OS-Linux-blue?style=flat&logo=linux&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/OS-Kali%20Linux-blue?style=flat&logo=kalilinux&logoColor=white)
+<div align="center">
 
-![Python](https://img.shields.io/badge/Code-Python-blue?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Code-Java-blue?style=flat&logo=java&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell-Bash-blue?style=flat&logo=gnubash&logoColor=white)
+**Languages & Core**
 
-![Nmap](https://img.shields.io/badge/Security-Nmap-blue?style=flat&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Security-Metasploit-blue?style=flat&logo=metasploit&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Security-Wireshark-blue?style=flat&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Security-Burp%20Suite-blue?style=flat&logo=burpsuite&logoColor=white)
-![John the Ripper](https://img.shields.io/badge/Security-John%20the%20Ripper-blue?style=flat&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Security-Cisco%20Packet%20Tracer-blue?style=flat&logo=cisco&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,bash,c,cpp,git,github,docker,vscode,mysql,linux&perline=11" alt="skills" />
 
-![Git](https://img.shields.io/badge/Tools-Git-blue?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Tools-Docker-blue?style=flat&logo=docker&logoColor=white)
-![VMware](https://img.shields.io/badge/Tools-VMware-blue?style=flat&logo=vmware&logoColor=white)
+**Offensive Security**
 
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white)
+![Ghidra](https://img.shields.io/badge/Ghidra-FF5722?style=for-the-badge&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge&logoColor=white)
+
+**Defensive / Network**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+
+</div>
+
+<!-- ===== CERTS ===== -->
 ## 📜 Certifications
 
-- CompTIA Security+ (in progress)
-- Cisco CCNA (planned)
+- 🎯 **CompTIA Security+** — *in progress*
+- 🎯 **Cisco CCNA** — *planned*
+- ✅ CodePath Cybersecurity Apprenticeship ×2
 
+<!-- ===== STATS ===== -->
+## 📈 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aminuzz&show_icons=true&count_private=true&hide_border=true&theme=radical" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aminuzz&layout=compact&langs_count=8&hide_border=true&theme=radical" alt="top langs" />
+
+<img width="80%" src="https://github-readme-activity-graph.vercel.app/graph?username=aminuzz&bg_color=0d1117&color=f85d7e&line=f85d7e&point=ffffff&area=true&hide_border=true" alt="activity graph" />
+
+<img width="90%" src="https://github-profile-trophy.vercel.app/?username=aminuzz&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=4" alt="trophies" />
+
+</div>
+
+<!-- ===== SNAKE (generated by the workflow in .github/workflows/snake.yml) ===== -->
+## 🐍 Contribution Snake
+
+<div align="center">
+
+![snake animation](https://raw.githubusercontent.com/aminuzz/aminuzz/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+<!-- ===== TRYHACKME ===== -->
 ## 🎯 TryHackMe
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-laminate-212C42?style=flat&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/laminate)
+<div align="center">
 
+[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/laminate.png)](https://tryhackme.com/p/laminate)
+
+</div>
+
+<!-- ===== QUOTE ===== -->
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="quote" />
+
+</div>
+
+<!-- ===== CONNECT ===== -->
 ## 🔗 Connect
 
-- [LinkedIn](https://linkedin.com/in/aminuz-zaman)
-- [TryHackMe](https://tryhackme.com/p/laminate)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aminuz-zaman)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/laminate)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aminuzz)
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,5,30&height=120&section=footer" alt="footer" />
